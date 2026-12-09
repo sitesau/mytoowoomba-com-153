@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1158,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-com-153",
+  "project": "toowoomba-business-directory-86958c9f27f4cb5f4b13cb17fe970235e6",
+  "parent_t1_ref": "mytoowoomba.com-010",
+  "node_role": "buffer",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "toowoomba business directory",
+  "intended_url": "http://toowoomba-business-directory-86958c9f27f4cb5f4b13cb17fe970235e6.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "1743acfe9c57b1c1",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/toowoomba-business-directory/",
+      "anchor": "https://sitesau.github.io/toowoomba-business-directory/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
